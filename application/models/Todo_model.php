@@ -1,4 +1,6 @@
 <?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
 class Todo_model extends CI_Model {
 
     // Get all todos from the database
